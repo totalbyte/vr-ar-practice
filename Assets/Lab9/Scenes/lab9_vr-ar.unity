@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: c54ea56df738d83489f2b13d419a60b1, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 0f713e40e54df4742942b7adc60e4ee5, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -206,7 +206,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -319,7 +319,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -431,7 +431,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -722,6 +722,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 6922128681497634715, guid: 4caf25ec7735b794cba8ea1b443f4c69, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8096200548877491444, guid: 4caf25ec7735b794cba8ea1b443f4c69, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.3
@@ -768,7 +772,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8867775873514341966, guid: 4caf25ec7735b794cba8ea1b443f4c69, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1052,7 +1056,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &150196484
 Transform:
@@ -1383,13 +1387,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 279224204}
     m_Modifications:
+    - target: {fileID: 5387514888067233168, guid: e515f1213e282ee46aad7c3162e3a5fe, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5892028066457162821, guid: e515f1213e282ee46aad7c3162e3a5fe, type: 3}
       propertyPath: m_Name
       value: Pastry_002
       objectReference: {fileID: 0}
     - target: {fileID: 5892028066457162821, guid: e515f1213e282ee46aad7c3162e3a5fe, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6525540916269141759, guid: e515f1213e282ee46aad7c3162e3a5fe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1539,13 +1547,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 3389535147910184026, guid: 40c9bca01c417ff46aaac2abb9e23aaa, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3750073737719618959, guid: 40c9bca01c417ff46aaac2abb9e23aaa, type: 3}
       propertyPath: m_Name
       value: Egg_003
       objectReference: {fileID: 0}
     - target: {fileID: 3750073737719618959, guid: 40c9bca01c417ff46aaac2abb9e23aaa, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4557960163016623925, guid: 40c9bca01c417ff46aaac2abb9e23aaa, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1805,7 +1817,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 415585789801359933, guid: 067f119ba8dc4a143adbfdd991568710, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1049239475617476743, guid: 067f119ba8dc4a143adbfdd991568710, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1846,6 +1858,10 @@ PrefabInstance:
     - target: {fileID: 1049239475617476743, guid: 067f119ba8dc4a143adbfdd991568710, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2217047974203149288, guid: 067f119ba8dc4a143adbfdd991568710, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1911,7 +1927,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 689186006657018477, guid: 4ed078e3feb872147b98e7a0b4c64b88, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1337718028868619192, guid: 4ed078e3feb872147b98e7a0b4c64b88, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2010,7 +2030,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -2122,7 +2142,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -2239,7 +2259,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -2278,7 +2298,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &279224204
 Transform:
@@ -2620,13 +2640,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 944598585}
     m_Modifications:
+    - target: {fileID: 5721554713584161106, guid: 5a9f318808ff1634f81eadfe82e0b92e, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6082102237009211527, guid: 5a9f318808ff1634f81eadfe82e0b92e, type: 3}
       propertyPath: m_Name
       value: Plate_007
       objectReference: {fileID: 0}
     - target: {fileID: 6082102237009211527, guid: 5a9f318808ff1634f81eadfe82e0b92e, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6857899686082816573, guid: 5a9f318808ff1634f81eadfe82e0b92e, type: 3}
       propertyPath: m_LocalScale.x
@@ -2877,10 +2901,10 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.9019608, g: 0.9411765, b: 1, a: 1}
-  m_Intensity: 20
+  m_Intensity: 8
   m_Range: 3
-  m_SpotAngle: 60
-  m_InnerSpotAngle: 30
+  m_SpotAngle: 40
+  m_InnerSpotAngle: 25
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
     m_Type: 2
@@ -3000,7 +3024,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5647120442110221154, guid: 0fd001ff25f48d443b9f5958d4753db1, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151466769664719543, guid: 0fd001ff25f48d443b9f5958d4753db1, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3020,13 +3048,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 2995661828733875838, guid: ebe8d52b25cf1be44ba3b85f73e16032, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3644053113659103147, guid: ebe8d52b25cf1be44ba3b85f73e16032, type: 3}
       propertyPath: m_Name
       value: Onion_003
       objectReference: {fileID: 0}
     - target: {fileID: 3644053113659103147, guid: ebe8d52b25cf1be44ba3b85f73e16032, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4168528215163194641, guid: ebe8d52b25cf1be44ba3b85f73e16032, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3144,7 +3176,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5377703952525443851, guid: 1146afa27f199754ea91290bd17f9158, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882137828100530910, guid: 1146afa27f199754ea91290bd17f9158, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5882137828100530910, guid: 1146afa27f199754ea91290bd17f9158, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -3249,7 +3285,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -3477,7 +3513,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 535952622380189083, guid: 5bc6992176faa084187e48dfd2d36405, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 881516673907646241, guid: 5bc6992176faa084187e48dfd2d36405, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3518,6 +3554,10 @@ PrefabInstance:
     - target: {fileID: 881516673907646241, guid: 5bc6992176faa084187e48dfd2d36405, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2049395538151253070, guid: 5bc6992176faa084187e48dfd2d36405, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3987,12 +4027,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 1828810320}
     m_Modifications:
     - target: {fileID: 5278477333572516098, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5278477333572516098, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1c02f4898ebbb3c478167bb7bcae95de, type: 2}
     - target: {fileID: 5926762789768386775, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
       propertyPath: m_Name
       value: Bottle_002
+      objectReference: {fileID: 0}
+    - target: {fileID: 5926762789768386775, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6416441960920613485, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4132,7 +4180,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -4166,12 +4214,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 150196484}
     m_Modifications:
     - target: {fileID: 3215258028507929982, guid: 23c2b8b3260ff8d4d8755833ed8b4891, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3215258028507929982, guid: 23c2b8b3260ff8d4d8755833ed8b4891, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967f051f469093142a8262b582b14d2c, type: 2}
     - target: {fileID: 4007667469557677227, guid: 23c2b8b3260ff8d4d8755833ed8b4891, type: 3}
       propertyPath: m_Name
       value: Ice_cream_001
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007667469557677227, guid: 23c2b8b3260ff8d4d8755833ed8b4891, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4383630783658583569, guid: 23c2b8b3260ff8d4d8755833ed8b4891, type: 3}
       propertyPath: m_LocalScale.x
@@ -4247,6 +4303,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Watermelon_002
       objectReference: {fileID: 0}
+    - target: {fileID: 2438219044263745189, guid: ef17798761c9ba94b89f37da783f7bd2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 3070781915555335199, guid: ef17798761c9ba94b89f37da783f7bd2, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.6
@@ -4298,6 +4358,10 @@ PrefabInstance:
     - target: {fileID: 3070781915555335199, guid: ef17798761c9ba94b89f37da783f7bd2, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4239777573032261488, guid: ef17798761c9ba94b89f37da783f7bd2, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4396,7 +4460,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -4475,7 +4539,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3394800387709398583, guid: 2dfe8d92211056e4cae8db23ee4e539d, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 3754942741690798050, guid: 2dfe8d92211056e4cae8db23ee4e539d, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4496,6 +4564,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1258623574}
     m_Modifications:
     - target: {fileID: 5278477333572516098, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5278477333572516098, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967f051f469093142a8262b582b14d2c, type: 2}
@@ -4505,7 +4577,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5926762789768386775, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6416441960920613485, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4799,7 +4871,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5301409003894543018, guid: 948f9db8718397b4b9010ea1b00d7d7a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5949992976974263167, guid: 948f9db8718397b4b9010ea1b00d7d7a, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5001,9 +5077,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 150196484}
     m_Modifications:
+    - target: {fileID: 7586834514673792408, guid: 4fc9f90ce4c27f2419d87b083a4b0585, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8235154880564712525, guid: 4fc9f90ce4c27f2419d87b083a4b0585, type: 3}
       propertyPath: m_Name
       value: Sandwich_001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8235154880564712525, guid: 4fc9f90ce4c27f2419d87b083a4b0585, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8719801311783161591, guid: 4fc9f90ce4c27f2419d87b083a4b0585, type: 3}
       propertyPath: m_LocalScale.x
@@ -5204,9 +5288,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 150196484}
     m_Modifications:
+    - target: {fileID: 5477930918889641961, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6270551464480110140, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
       propertyPath: m_Name
       value: Cheesecake_001
+      objectReference: {fileID: 0}
+    - target: {fileID: 6270551464480110140, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6651440586862898310, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
       propertyPath: m_LocalScale.x
@@ -5284,7 +5376,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5123652026521811095, guid: 52606dc9b1e5b774ca045dc69ee5328a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 5499193059708674605, guid: 52606dc9b1e5b774ca045dc69ee5328a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5325,6 +5417,10 @@ PrefabInstance:
     - target: {fileID: 5499193059708674605, guid: 52606dc9b1e5b774ca045dc69ee5328a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6636654586262542658, guid: 52606dc9b1e5b774ca045dc69ee5328a, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5423,7 +5519,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -5570,13 +5666,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 990804139846527388, guid: 6e95e7f04a74d9f4ebcac493d72479ce, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1639582314757769289, guid: 6e95e7f04a74d9f4ebcac493d72479ce, type: 3}
       propertyPath: m_Name
       value: Watermelon_003
       objectReference: {fileID: 0}
     - target: {fileID: 1639582314757769289, guid: 6e95e7f04a74d9f4ebcac493d72479ce, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2128838959576781555, guid: 6e95e7f04a74d9f4ebcac493d72479ce, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5637,6 +5737,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1731325123}
     m_Modifications:
     - target: {fileID: 7227625454123072456, guid: 36ad7f3dcb040a347afcbce3e20f8bf0, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7227625454123072456, guid: 36ad7f3dcb040a347afcbce3e20f8bf0, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f6eec946447ad884c9cedee18e34c7cd, type: 2}
@@ -5695,6 +5799,10 @@ PrefabInstance:
     - target: {fileID: 9173079819409955357, guid: 36ad7f3dcb040a347afcbce3e20f8bf0, type: 3}
       propertyPath: m_Name
       value: Plate_001
+      objectReference: {fileID: 0}
+    - target: {fileID: 9173079819409955357, guid: 36ad7f3dcb040a347afcbce3e20f8bf0, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5939,7 +6047,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -6257,6 +6365,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1828810320}
     m_Modifications:
     - target: {fileID: 4762511350024178339, guid: 3b0aec5d46609e949b5d86489bdfe2ca, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4762511350024178339, guid: 3b0aec5d46609e949b5d86489bdfe2ca, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1c02f4898ebbb3c478167bb7bcae95de, type: 2}
@@ -6304,6 +6416,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Glass_001
       objectReference: {fileID: 0}
+    - target: {fileID: 6419646691633965942, guid: 3b0aec5d46609e949b5d86489bdfe2ca, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6323,6 +6439,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 279224204}
     m_Modifications:
     - target: {fileID: 5223811637810762825, guid: c793c1c683b651642a950e7923ea72a1, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5223811637810762825, guid: c793c1c683b651642a950e7923ea72a1, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967f051f469093142a8262b582b14d2c, type: 2}
@@ -6332,7 +6452,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6016326905180763548, guid: c793c1c683b651642a950e7923ea72a1, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6356155625069408038, guid: c793c1c683b651642a950e7923ea72a1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6685,7 +6805,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -6724,7 +6844,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7084496709307224104, guid: bbfd6ed722832df4eb4e10611472d899, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7573612650980838034, guid: bbfd6ed722832df4eb4e10611472d899, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6766,6 +6886,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8741992965540540925, guid: bbfd6ed722832df4eb4e10611472d899, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6790,7 +6914,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &944598585
 Transform:
@@ -6868,7 +6992,7 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 1, g: 0.9254902, b: 0.8235294, a: 1}
-  m_Intensity: 40
+  m_Intensity: 15
   m_Range: 2.7
   m_SpotAngle: 45
   m_InnerSpotAngle: 25
@@ -6991,7 +7115,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7802657673976291457, guid: 422d50ab759b2984da51f0b2384dc4fc, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595233826936619348, guid: 422d50ab759b2984da51f0b2384dc4fc, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7082,7 +7210,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1016311870
 Transform:
@@ -7271,7 +7399,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 684980232007776303, guid: ffdd9ce98f108ca4fb8b4cbf8cb383e7, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1333476245212715514, guid: ffdd9ce98f108ca4fb8b4cbf8cb383e7, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7294,6 +7426,10 @@ PrefabInstance:
     - target: {fileID: 6936942613451413660, guid: 7ec066d859d587248823260133d982ee, type: 3}
       propertyPath: m_Name
       value: Burger_001
+      objectReference: {fileID: 0}
+    - target: {fileID: 6936942613451413660, guid: 7ec066d859d587248823260133d982ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714428809792635430, guid: 7ec066d859d587248823260133d982ee, type: 3}
       propertyPath: m_LocalScale.x
@@ -7634,7 +7770,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -7667,6 +7803,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 2705089961656179403, guid: 476d93b799aa17e4ea1c293a1083834a, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3873452059917427108, guid: 476d93b799aa17e4ea1c293a1083834a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.55
@@ -7713,7 +7853,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4506577709900659486, guid: 476d93b799aa17e4ea1c293a1083834a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7733,13 +7873,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 5425987333023298975, guid: e8169ddb80384cb459b0e8e1510af91d, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5786007090249126986, guid: e8169ddb80384cb459b0e8e1510af91d, type: 3}
       propertyPath: m_Name
       value: Egg_001
       objectReference: {fileID: 0}
     - target: {fileID: 5786007090249126986, guid: e8169ddb80384cb459b0e8e1510af91d, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6559447122716954352, guid: e8169ddb80384cb459b0e8e1510af91d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7854,6 +7998,10 @@ PrefabInstance:
     - target: {fileID: 828334971150611086, guid: 979cec6c5b28f5844bd1fad8e2e19c96, type: 3}
       propertyPath: m_Name
       value: Coffee_005
+      objectReference: {fileID: 0}
+    - target: {fileID: 828334971150611086, guid: 979cec6c5b28f5844bd1fad8e2e19c96, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7975,13 +8123,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 7865818586078794472, guid: 4b2cff425539190488dfa41b561f0505, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8514613804020790077, guid: 4b2cff425539190488dfa41b561f0505, type: 3}
       propertyPath: m_Name
       value: Sasuage_003
       objectReference: {fileID: 0}
     - target: {fileID: 8514613804020790077, guid: 4b2cff425539190488dfa41b561f0505, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 9034832769095281031, guid: 4b2cff425539190488dfa41b561f0505, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8072,8 +8224,8 @@ Light:
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 0.85
-    m_Bias: 0.05
-    m_NormalBias: 0.4
+    m_Bias: 0.5
+    m_NormalBias: 0.2
     m_NearPlane: 0.2
     m_CullingMatrixOverride:
       e00: 1
@@ -8174,7 +8326,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 393648512244803489, guid: 22d9f5b5852316e40a64df60f3318e09, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1026070370832497947, guid: 22d9f5b5852316e40a64df60f3318e09, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8215,6 +8367,10 @@ PrefabInstance:
     - target: {fileID: 1026070370832497947, guid: 22d9f5b5852316e40a64df60f3318e09, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2195075236990928500, guid: 22d9f5b5852316e40a64df60f3318e09, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2195075236990928500, guid: 22d9f5b5852316e40a64df60f3318e09, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -8345,6 +8501,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1258623574}
     m_Modifications:
     - target: {fileID: 374679018595235994, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 374679018595235994, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967f051f469093142a8262b582b14d2c, type: 2}
@@ -8394,7 +8554,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2176325921702058319, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8420,7 +8580,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1192891891
 Transform:
@@ -8546,7 +8706,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 777227596706335877, guid: 5cf3c80b550b62043a45f2870ead2faa, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1281757955034738000, guid: 5cf3c80b550b62043a45f2870ead2faa, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8572,7 +8736,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1258623574
 Transform:
@@ -8681,7 +8845,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -10316,7 +10480,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -10409,6 +10573,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1828810320}
     m_Modifications:
     - target: {fileID: 374679018595235994, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 374679018595235994, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967f051f469093142a8262b582b14d2c, type: 2}
@@ -10455,6 +10623,10 @@ PrefabInstance:
     - target: {fileID: 2176325921702058319, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
       propertyPath: m_Name
       value: Soda_002
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176325921702058319, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10666,7 +10838,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -10699,13 +10871,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 5619173619004371700, guid: af95ee4ccfbfd874487f3f2519f9e9ad, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6267793327357154081, guid: af95ee4ccfbfd874487f3f2519f9e9ad, type: 3}
       propertyPath: m_Name
       value: Mushroom_004
       objectReference: {fileID: 0}
     - target: {fileID: 6267793327357154081, guid: af95ee4ccfbfd874487f3f2519f9e9ad, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6751032722709252507, guid: af95ee4ccfbfd874487f3f2519f9e9ad, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10844,7 +11020,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -10939,13 +11115,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 279224204}
     m_Modifications:
+    - target: {fileID: 7896495172607665328, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8544736922746111333, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
       propertyPath: m_Name
       value: Donut_002
       objectReference: {fileID: 0}
     - target: {fileID: 8544736922746111333, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 9069915780405141471, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11011,7 +11191,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1613522367
 Transform:
@@ -11373,7 +11553,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -11589,13 +11769,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1016311870}
     m_Modifications:
+    - target: {fileID: 5288827053563662890, guid: 859b78fdebd5c0c42a62a104012f41c1, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5937235655612232703, guid: 859b78fdebd5c0c42a62a104012f41c1, type: 3}
       propertyPath: m_Name
       value: Pepper_003
       objectReference: {fileID: 0}
     - target: {fileID: 5937235655612232703, guid: 859b78fdebd5c0c42a62a104012f41c1, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6426246288517146949, guid: 859b78fdebd5c0c42a62a104012f41c1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11655,6 +11839,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 279224204}
     m_Modifications:
+    - target: {fileID: 7226676613651359766, guid: 07608e1918e2526448c28e6811fd1865, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8359099597973361529, guid: 07608e1918e2526448c28e6811fd1865, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.6
@@ -11701,7 +11889,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9172333150982916547, guid: 07608e1918e2526448c28e6811fd1865, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11882,6 +12070,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
     - target: {fileID: 3447804041379861150, guid: ed42dababd733cf4e88fe42383aab1d7, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3447804041379861150, guid: ed42dababd733cf4e88fe42383aab1d7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967f051f469093142a8262b582b14d2c, type: 2}
@@ -11891,7 +12083,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3808343180948403019, guid: ed42dababd733cf4e88fe42383aab1d7, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4580762659930352113, guid: ed42dababd733cf4e88fe42383aab1d7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12030,7 +12222,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -12183,7 +12375,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1731325123
 Transform:
@@ -12213,13 +12405,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 279224204}
     m_Modifications:
+    - target: {fileID: 5477930918889641961, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6270551464480110140, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
       propertyPath: m_Name
       value: Cheesecake_001
       objectReference: {fileID: 0}
     - target: {fileID: 6270551464480110140, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6651440586862898310, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12358,7 +12554,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -12434,7 +12630,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1771464816
 Transform:
@@ -12550,7 +12746,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1828810320
 Transform:
@@ -12578,13 +12774,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771464816}
     m_Modifications:
+    - target: {fileID: 5669594261509298199, guid: 692789a367327de4bafef88624a1f713, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6174027724889618882, guid: 692789a367327de4bafef88624a1f713, type: 3}
       propertyPath: m_Name
       value: Chili_002
       objectReference: {fileID: 0}
     - target: {fileID: 6174027724889618882, guid: 692789a367327de4bafef88624a1f713, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6837974059331167096, guid: 692789a367327de4bafef88624a1f713, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12936,7 +13136,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7222059551346536896, guid: f5cc334d068ec194a9c562d1b2e44013, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8030542972846762874, guid: f5cc334d068ec194a9c562d1b2e44013, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12977,6 +13177,10 @@ PrefabInstance:
     - target: {fileID: 8030542972846762874, guid: f5cc334d068ec194a9c562d1b2e44013, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9167381150666428437, guid: f5cc334d068ec194a9c562d1b2e44013, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 9167381150666428437, guid: f5cc334d068ec194a9c562d1b2e44013, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -13191,7 +13395,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -13303,7 +13507,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -13452,6 +13656,10 @@ PrefabInstance:
     - target: {fileID: 1352431934023657281, guid: 1c8691999c13e1140a6ab28eb82be67b, type: 3}
       propertyPath: m_Name
       value: Croissant_001
+      objectReference: {fileID: 0}
+    - target: {fileID: 1352431934023657281, guid: 1c8691999c13e1140a6ab28eb82be67b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1841722663436795387, guid: 1c8691999c13e1140a6ab28eb82be67b, type: 3}
       propertyPath: m_LocalScale.x
@@ -13713,6 +13921,10 @@ PrefabInstance:
     - target: {fileID: 8544736922746111333, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
       propertyPath: m_Name
       value: Donut_002
+      objectReference: {fileID: 0}
+    - target: {fileID: 8544736922746111333, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9069915780405141471, guid: 803f4733faf25cf41810d9c5be2f03be, type: 3}
       propertyPath: m_LocalPosition.x
@@ -14038,7 +14250,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -14192,7 +14404,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -14304,7 +14516,7 @@ MeshRenderer:
   m_StaticBatchRoot: {fileID: 0}
   m_ProbeAnchor: {fileID: 0}
   m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
+  m_ScaleInLightmap: 3
   m_ReceiveGI: 1
   m_PreserveUVs: 0
   m_IgnoreNormalsForChartDetection: 0
@@ -14526,7 +14738,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6998495300129361040, guid: f22e42c13950b41499b1c427844e8f2e, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7661879475159946794, guid: f22e42c13950b41499b1c427844e8f2e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -14567,6 +14779,10 @@ PrefabInstance:
     - target: {fileID: 7661879475159946794, guid: f22e42c13950b41499b1c427844e8f2e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8799851244771093829, guid: f22e42c13950b41499b1c427844e8f2e, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
