@@ -8407,6 +8407,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1135904388}
   - component: {fileID: 1135904389}
+  - component: {fileID: 1135904390}
   m_Layer: 0
   m_Name: PT_Stove_Sizzle
   m_TagString: Untagged
@@ -8526,6 +8527,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1135904390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135904387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd808f7d52afae4fb246fa4720c006f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MaxDistanceFade
+  fadeLength: 1
 --- !u!1001 &1139438152
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9347,6 +9361,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1325495658}
   - component: {fileID: 1325495659}
+  - component: {fileID: 1325495660}
   m_Layer: 0
   m_Name: PT_Fridge_Hum
   m_TagString: Untagged
@@ -9466,6 +9481,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1325495660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1325495657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd808f7d52afae4fb246fa4720c006f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MaxDistanceFade
+  fadeLength: 1
 --- !u!1 &1343667140
 GameObject:
   m_ObjectHideFlags: 0

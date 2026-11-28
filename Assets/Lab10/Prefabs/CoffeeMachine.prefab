@@ -280,6 +280,7 @@ GameObject:
   m_Component:
   - component: {fileID: 389968084136774202}
   - component: {fileID: 7848941466922238909}
+  - component: {fileID: 7356196180217641471}
   m_Layer: 0
   m_Name: PT_CoffeeMachine
   m_TagString: Untagged
@@ -399,6 +400,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &7356196180217641471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2308243242086443213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd808f7d52afae4fb246fa4720c006f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MaxDistanceFade
+  fadeLength: 1
 --- !u!1 &2651422654014830099
 GameObject:
   m_ObjectHideFlags: 0
