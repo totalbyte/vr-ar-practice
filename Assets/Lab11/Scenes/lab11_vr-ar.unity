@@ -39701,7 +39701,7 @@ MonoBehaviour:
   mainPage: {fileID: 253559011}
   infoPage: {fileID: 286764278}
   head: {fileID: 578217934}
-  distance: 1.6
+  distance: 1.5
   heightOffset: -0.1
   startDelay: 0.5
   disableWhileOpen:
