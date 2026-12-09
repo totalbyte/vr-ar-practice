@@ -75365,11 +75365,179 @@ PrefabInstance:
       propertyPath: m_Name
       value: CoffeeMachine
       objectReference: {fileID: 0}
+    - target: {fileID: 7848941466922238909, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3830454584621273177, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8993790057272475502}
+    - targetCorrespondingSourceObject: {fileID: 3830454584621273177, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8993790057272475501}
+    - targetCorrespondingSourceObject: {fileID: 3830454584621273177, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8993790057272475500}
   m_SourcePrefab: {fileID: 100100000, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+--- !u!82 &8993790057272475497 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 7848941466922238909, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+  m_PrefabInstance: {fileID: 8993790057272475496}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &8993790057272475498 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 4241754602837184929, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+  m_PrefabInstance: {fileID: 8993790057272475496}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8993790057272475499 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3830454584621273177, guid: d61d3eaa56c015e41be5e3c3a78a2ad6, type: 3}
+  m_PrefabInstance: {fileID: 8993790057272475496}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8993790057272475500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8993790057272475499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a35f6cfbfba9b548aaa00d52cfe8a50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8993790057272475502}
+        m_TargetAssemblyTypeName: HoverHighlight, Assembly-CSharp
+        m_MethodName: HighlightOn
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8993790057272475502}
+        m_TargetAssemblyTypeName: HoverHighlight, Assembly-CSharp
+        m_MethodName: HighlightOff
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8993790057272475501}
+        m_TargetAssemblyTypeName: CoffeeMachineBrewer, Assembly-CSharp
+        m_MethodName: Brew
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+--- !u!114 &8993790057272475501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8993790057272475499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d591811da850f70499b2d148e4ee2ae0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoffeeMachineBrewer
+  brewSource: {fileID: 8993790057272475497}
+  brewDuration: 6
+  fadeOutTime: 0.6
+  indicator: {fileID: 8993790057272475498}
+  brewingColor: {r: 0.2, g: 1, b: 0.3, a: 1}
+--- !u!114 &8993790057272475502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8993790057272475499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d94920de87e2c44bbb9ca96b236f811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverHighlight
+  hoverScale: 1.05
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
