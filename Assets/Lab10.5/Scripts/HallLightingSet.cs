@@ -3,7 +3,7 @@ using UnityEngine.Rendering;
 
 /// один запечений стан освітлення зали (увімкнено або вимкнено):
 /// копії лайтмап, значення light probes і кубмапи reflection probes.
-/// Заповнюється інструментом Lab10.5 → Bake Hall Lighting (On + Off), вручну не редагується.
+/// Заповнюється інструментом Extras → Bake Hall Lighting (On + Off), вручну не редагується.
 public class HallLightingSet : ScriptableObject
 {
     public Texture2D[] lightmapColor;    // Lightmap-N_comp_light

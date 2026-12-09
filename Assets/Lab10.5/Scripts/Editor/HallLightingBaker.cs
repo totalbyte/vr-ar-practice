@@ -11,7 +11,7 @@ public static class HallLightingBaker
 {
     const string Root = "Assets/Lab10.5/Lighting";
 
-    [MenuItem("Lab10.5/Bake Hall Lighting (On + Off)")]
+    [MenuItem("Extras/Bake Hall Lighting (On + Off)")]
     public static void BakeBoth()
     {
         var sw = Object.FindAnyObjectByType<HallLightSwitch>();

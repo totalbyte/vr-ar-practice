@@ -14,7 +14,7 @@ public class HallLightSwitch : MonoBehaviour
         public Material off;  // той самий, але без свічення
     }
 
-    [Header("Запечені стани (створює Lab10.5 → Bake Hall Lighting)")]
+    [Header("Запечені стани (створює Extras → Bake Hall Lighting)")]
     [SerializeField] private HallLightingSet onSet;
     [SerializeField] private HallLightingSet offSet;
 
